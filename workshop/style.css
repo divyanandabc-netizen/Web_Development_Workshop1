@@ -1,0 +1,92 @@
+h1{
+    background-color: sandybrown;
+    text-decoration: double;
+    color: black;
+    text-align: center;
+    font-family:cursive;
+    font-size: xx-large;
+    font-weight: 100;
+    border-style: dashed;
+     border: 5px solid black;
+     border-radius: 40%;
+     padding: 10px;
+     margin: 10px;
+     background-image: url("images.jpeg");
+}
+h2{
+    background-color: sandybrown;
+    text-decoration: double;
+    color: black;
+    text-align: center;
+    font-family: cursive;
+    font-size: xx-large;
+    font-weight: 200;
+    border-style: groove;
+    border-radius: 20%;
+    border: 5px solid black;
+    border-radius: 40%;
+    padding: 10px;
+    margin: 10px;
+}
+h3{
+    background-color: sandybrown;
+    text-decoration: double;
+    color: black;
+    text-align: center;
+    font-size: xx-large;
+    font-size: xx-large;
+    font-weight: 300;
+    border-style: double;
+     border: 5px solid black;
+     border-radius: 40%;
+     padding: 10px;
+     margin: 10px;
+}
+h4{
+    background-color: sandybrown;
+    text-decoration: double;
+    color: black;
+    text-align: center;
+    font-family: Courier;
+    font-size: xx-large;
+    font-weight: 400;
+    border-style: inset;
+     border: 5px solid black;
+     border-radius: 40%;
+     padding: 10px;
+     margin: 10px;
+      background-image: url("images.jpeg");
+      
+}
+h1:hover{
+    color: blue;
+    background-color:orange;
+}
+h2:hover{
+    color: blue;
+    background-color:orange;
+}
+h3:hover{
+    color: blue;
+    background-color:orange;
+}
+h4:hover{
+    color: blue;
+    background-color:red;
+}
+h1:active{
+    color: brown;
+    background-color: black;
+}
+h2:active{
+    color: brown;
+    background-color: black;
+}
+h3:active{
+    color: brown;
+    background-color: black;
+}
+h4:active{
+    color: brown;
+    background-color: black;
+}
